@@ -1,0 +1,434 @@
+{
+	"ver": 1,
+	"name": "Reading & Media Tracker",
+	"icon": "book",
+	"item_name": "Item",
+	"description": "Track books, movies, and TV shows you've read or watched",
+	"show_sidebar_items": true,
+	"show_cmdpal_items": false,
+	"home": false,
+	"sidebar_action": {
+		"guid": null,
+		"action": "overview"
+	},
+	"default_banner": null,
+	"fields": [
+		{
+			"id": "title",
+			"label": "Title",
+			"type": "text",
+			"icon": "ti-abc",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "type",
+			"label": "Type",
+			"type": "choice",
+			"icon": "ti-tag",
+			"many": false,
+			"read_only": false,
+			"active": true,
+			"choices": [
+				{
+					"id": "book",
+					"label": "Book",
+					"icon": "ti-book",
+					"color": "2",
+					"active": true
+				},
+				{
+					"id": "movie",
+					"label": "Movie",
+					"icon": "ti-movie",
+					"color": "4",
+					"active": true
+				},
+				{
+					"id": "tv",
+					"label": "TV Show",
+					"icon": "ti-tv",
+					"color": "5",
+					"active": true
+				}
+			]
+		},
+		{
+			"id": "status",
+			"label": "Status",
+			"type": "choice",
+			"icon": "ti-check",
+			"many": false,
+			"read_only": false,
+			"active": true,
+			"choices": [
+				{
+					"id": "want-to",
+					"label": "Want to Read/Watch",
+					"icon": "ti-bookmark",
+					"color": "9",
+					"active": true
+				},
+				{
+					"id": "in-progress",
+					"label": "Reading/Watching",
+					"icon": "ti-clock",
+					"color": "3",
+					"active": true
+				},
+				{
+					"id": "completed",
+					"label": "Completed",
+					"icon": "ti-check",
+					"color": "2",
+					"active": true
+				}
+			]
+		},
+		{
+			"id": "rating",
+			"label": "Rating",
+			"type": "number",
+			"icon": "ti-star",
+			"many": false,
+			"read_only": false,
+			"active": true,
+			"number_format": "plain"
+		},
+		{
+			"id": "year",
+			"label": "Year",
+			"type": "number",
+			"icon": "ti-calendar",
+			"many": false,
+			"read_only": false,
+			"active": true,
+			"number_format": "plain"
+		},
+		{
+			"id": "description",
+			"label": "Description",
+			"type": "text",
+			"icon": "ti-notes",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "date_completed",
+			"label": "Date Completed",
+			"type": "datetime",
+			"icon": "ti-calendar",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "cover",
+			"label": "Cover",
+			"type": "banner",
+			"icon": "ti-photo",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "author",
+			"label": "Author",
+			"type": "text",
+			"icon": "ti-user",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "pages",
+			"label": "Pages",
+			"type": "number",
+			"icon": "ti-book",
+			"many": false,
+			"read_only": false,
+			"active": true,
+			"number_format": "plain"
+		},
+		{
+			"id": "isbn",
+			"label": "ISBN",
+			"type": "text",
+			"icon": "ti-barcode",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "director",
+			"label": "Director",
+			"type": "text",
+			"icon": "ti-user",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "runtime",
+			"label": "Runtime (minutes)",
+			"type": "number",
+			"icon": "ti-clock",
+			"many": false,
+			"read_only": false,
+			"active": true,
+			"number_format": "plain"
+		},
+		{
+			"id": "seasons",
+			"label": "Seasons",
+			"type": "number",
+			"icon": "ti-list",
+			"many": false,
+			"read_only": false,
+			"active": true,
+			"number_format": "plain"
+		},
+		{
+			"id": "episodes",
+			"label": "Episodes",
+			"type": "number",
+			"icon": "ti-list",
+			"many": false,
+			"read_only": false,
+			"active": true,
+			"number_format": "plain"
+		},
+		{
+			"id": "network",
+			"label": "Network",
+			"type": "text",
+			"icon": "ti-tv",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "writers",
+			"label": "Writers",
+			"type": "text",
+			"icon": "ti-pencil",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "creators",
+			"label": "Creators",
+			"type": "text",
+			"icon": "ti-user",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "actors",
+			"label": "Actors",
+			"type": "text",
+			"icon": "ti-users",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "genre",
+			"label": "Genre",
+			"type": "text",
+			"icon": "ti-tag",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "publisher",
+			"label": "Publisher",
+			"type": "text",
+			"icon": "ti-building",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "language",
+			"label": "Language",
+			"type": "text",
+			"icon": "ti-abc",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "notes",
+			"label": "Notes",
+			"type": "text",
+			"icon": "ti-notes",
+			"many": false,
+			"read_only": false,
+			"active": true
+		},
+		{
+			"id": "created_at",
+			"label": "Created",
+			"type": "datetime",
+			"icon": "ti-clock-plus",
+			"many": false,
+			"read_only": true,
+			"active": true
+		},
+		{
+			"id": "updated_at",
+			"label": "Modified",
+			"type": "datetime",
+			"icon": "ti-clock-edit",
+			"many": false,
+			"read_only": true,
+			"active": true
+		}
+	],
+	"views": [
+		{
+			"id": "bookshelf",
+			"label": "Bookshelf",
+			"description": "Beautiful bookshelf view with different styles for each media type",
+			"type": "custom",
+			"icon": "ti-books",
+			"shown": true,
+			"read_only": false,
+			"sort_field_id": "updated_at",
+			"sort_dir": "desc",
+			"group_by_field_id": null,
+			"field_ids": ["title", "type", "status", "rating", "cover"],
+			"query": ""
+		},
+		{
+			"id": "timeline",
+			"label": "Timeline",
+			"description": "Chronological timeline of your media consumption",
+			"type": "custom",
+			"icon": "ti-calendar",
+			"shown": true,
+			"read_only": false,
+			"sort_field_id": "date_completed",
+			"sort_dir": "desc",
+			"group_by_field_id": null,
+			"field_ids": ["title", "type", "status", "rating", "cover", "date_completed"],
+			"query": ""
+		},
+		{
+			"id": "stats",
+			"label": "Stats",
+			"description": "Visual statistics and analytics dashboard",
+			"type": "custom",
+			"icon": "ti-chart-bar",
+			"shown": true,
+			"read_only": false,
+			"sort_field_id": "updated_at",
+			"sort_dir": "desc",
+			"group_by_field_id": null,
+			"field_ids": ["title", "type", "status", "rating", "year"],
+			"query": ""
+		},
+		{
+			"id": "discovery",
+			"label": "Discovery",
+			"description": "Discover and explore your collection",
+			"type": "custom",
+			"icon": "ti-sparkles",
+			"shown": true,
+			"read_only": false,
+			"sort_field_id": "updated_at",
+			"sort_dir": "desc",
+			"group_by_field_id": null,
+			"field_ids": ["title", "type", "status", "rating", "cover"],
+			"query": ""
+		},
+		{
+			"id": "gallery",
+			"label": "Gallery",
+			"description": "Visual gallery view",
+			"type": "gallery",
+			"icon": "ti-layout-grid",
+			"shown": true,
+			"read_only": false,
+			"sort_field_id": "updated_at",
+			"sort_dir": "desc",
+			"group_by_field_id": null,
+			"field_ids": ["title", "type", "status", "rating", "cover"],
+			"query": ""
+		},
+		{
+			"id": "books",
+			"label": "Books",
+			"description": "Books only",
+			"type": "table",
+			"icon": "ti-book",
+			"shown": true,
+			"read_only": false,
+			"sort_field_id": "updated_at",
+			"sort_dir": "desc",
+			"group_by_field_id": null,
+			"field_ids": ["title", "author", "year", "status", "rating", "date_completed"],
+			"query": "@\"Reading & Media Tracker\".Type = \"Book\""
+		},
+		{
+			"id": "movies",
+			"label": "Movies",
+			"description": "Movies only",
+			"type": "table",
+			"icon": "ti-movie",
+			"shown": true,
+			"read_only": false,
+			"sort_field_id": "updated_at",
+			"sort_dir": "desc",
+			"group_by_field_id": null,
+			"field_ids": ["title", "director", "year", "runtime", "status", "rating", "date_completed"],
+			"query": "@\"Reading & Media Tracker\".Type = \"Movie\""
+		},
+		{
+			"id": "tv-shows",
+			"label": "TV Shows",
+			"description": "TV shows only",
+			"type": "table",
+			"icon": "ti-tv",
+			"shown": true,
+			"read_only": false,
+			"sort_field_id": "updated_at",
+			"sort_dir": "desc",
+			"group_by_field_id": null,
+			"field_ids": ["title", "network", "year", "seasons", "episodes", "status", "rating", "date_completed"],
+			"query": "@\"Reading & Media Tracker\".Type = \"TV Show\""
+		},
+		{
+			"id": "table",
+			"label": "All Items",
+			"description": "All media types",
+			"type": "table",
+			"icon": "ti-table",
+			"shown": true,
+			"read_only": false,
+			"sort_field_id": "updated_at",
+			"sort_dir": "desc",
+			"group_by_field_id": null,
+			"field_ids": ["title", "type", "status", "rating", "year", "author", "director", "network", "date_completed"],
+			"query": ""
+		}
+	],
+	"page_field_ids": ["title", "type", "status", "rating", "year", "description", "date_completed", "cover", "author", "pages", "isbn", "director", "runtime", "seasons", "episodes", "network", "writers", "creators", "actors", "genre", "publisher", "language", "notes"],
+	"sidebar_record_sort_field_id": "updated_at",
+	"sidebar_record_sort_dir": "desc",
+	"managed": {
+		"fields": false,
+		"views": false,
+		"sidebar": false
+	},
+	"custom": {
+		"omdb_api_key": "",
+		"tmdb_api_key": ""
+	}
+}
