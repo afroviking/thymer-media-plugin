@@ -1,5 +1,5 @@
 /**
- * Reading & Media Tracker Plugin
+ * Media Tracker Plugin
  * 
  * Track books, movies, and TV shows with custom views and automatic metadata fetching
  */
@@ -2154,7 +2154,7 @@ class Plugin extends CollectionPlugin {
 		if (typeof title !== 'string') return null;
 		try {
 			const config = this.getConfiguration();
-			const apiKey = config.custom?.omdb_api_key || 'b76aa056';
+			const apiKey = config.custom?.omdb_api_key || '';
 			
 			// OMDB API
 			const searchUrl = `https://www.omdbapi.com/?apikey=${apiKey}&t=${encodeURIComponent(title)}${year ? `&y=${year}` : ''}&type=${type === 'tv' ? 'series' : 'movie'}`;
